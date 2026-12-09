@@ -1,5 +1,6 @@
 backend:
   name: git-gateway
+  repo: r49224773-ops/delhi-digital-growth
   branch: main
 
 # Alternative (pure GitHub – uncomment and edit if preferred):
