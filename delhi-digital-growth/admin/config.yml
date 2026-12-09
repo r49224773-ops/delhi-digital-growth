@@ -1,0 +1,68 @@
+backend:
+  name: git-gateway
+  branch: main
+
+# Alternative (pure GitHub – uncomment and edit if preferred):
+# backend:
+#   name: github
+#   repo: your-username/delhi-digital-growth
+#   branch: main
+
+media_folder: "images/uploads"
+public_folder: "/images/uploads"
+
+collections:
+  # ========== BLOG POSTS ==========
+  - name: "blog"
+    label: "Blog Posts"
+    folder: "content/blog"
+    create: true
+    slug: "{{slug}}"
+    fields:
+      - { label: "Title", name: "title", widget: "string" }
+      - { label: "Publish Date", name: "date", widget: "datetime" }
+      - { label: "Description (SEO)", name: "description", widget: "text" }
+      - { label: "Category", name: "category", widget: "select", options: ["SEO", "Google Ads", "Social Media", "Strategy", "Web Development", "Content"] }
+      - { label: "Read Time", name: "readTime", widget: "string", default: "5 min read" }
+      - { label: "Featured Image", name: "image", widget: "image", required: false }
+      - { label: "Body", name: "body", widget: "markdown" }
+
+  # ========== HOMEPAGE & ABOUT CONTENT ==========
+  - name: "pages"
+    label: "Pages Content"
+    files:
+      - label: "Homepage"
+        name: "homepage"
+        file: "content/homepage.json"
+        fields:
+          - { label: "Hero Title", name: "heroTitle", widget: "string" }
+          - { label: "Hero Subtitle", name: "heroSubtitle", widget: "text" }
+          - { label: "Primary CTA Text", name: "ctaPrimary", widget: "string", default: "Get Free Growth Audit" }
+          - { label: "Clients Served", name: "statClients", widget: "string", default: "150+" }
+          - { label: "Avg ROI", name: "statROI", widget: "string", default: "3.2x" }
+          - { label: "Client Retention", name: "statRetention", widget: "string", default: "98%" }
+
+      - label: "About Page"
+        name: "about"
+        file: "content/about.json"
+        fields:
+          - { label: "Page Title", name: "title", widget: "string" }
+          - { label: "Main Story", name: "story", widget: "markdown" }
+          - { label: "Clients Served", name: "statClients", widget: "string" }
+          - { label: "Avg ROI", name: "statROI", widget: "string" }
+          - { label: "Retention", name: "statRetention", widget: "string" }
+          - { label: "Years Experience", name: "statYears", widget: "string" }
+
+  # ========== SITE SETTINGS ==========
+  - name: "settings"
+    label: "Site Settings"
+    files:
+      - label: "General Settings"
+        name: "general"
+        file: "content/settings.json"
+        fields:
+          - { label: "Site Title", name: "siteTitle", widget: "string" }
+          - { label: "Contact Email", name: "email", widget: "string" }
+          - { label: "Phone / WhatsApp (with country code)", name: "phone", widget: "string", hint: "Example: 919876543210" }
+          - { label: "Address", name: "address", widget: "string" }
+          - { label: "WhatsApp Default Message", name: "whatsappMessage", widget: "string", default: "Hi, I want to know more about digital marketing services." }

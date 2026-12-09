@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us | Delhi Digital Growth</title>
+  <meta name="description" content="Get in touch with Delhi Digital Growth for a free digital marketing audit or to discuss how we can help grow your business in Delhi NCR.">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primary: { 50:'#eff6ff',100:'#dbeafe',200:'#bfdbfe',300:'#93c5fd',400:'#60a5fa',500:'#3b82f6',600:'#2563eb',700:'#1d4ed8',800:'#1e40af',900:'#1e3a8a' },
+            accent: { 400:'#fbbf24',500:'#f59e0b',600:'#d97706' }
+          }
+        }
+      }
+    }
+  </script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>body{font-family:'Inter',system-ui,sans-serif}.gradient-bg{background:linear-gradient(135deg,#1e3a8a 0%,#2563eb 50%,#3b82f6 100%)}</style>
+</head>
+<body class="bg-slate-50 text-slate-800 antialiased">
+  <nav class="bg-white/95 backdrop-blur-md sticky top-0 z-50 border-b border-slate-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex justify-between items-center h-16">
+        <a href="index.html" class="flex items-center gap-2">
+          <div class="w-9 h-9 rounded-lg bg-primary-600 flex items-center justify-center text-white font-bold text-lg">D</div>
+          <span class="font-bold text-xl text-slate-900">Delhi Digital <span class="text-primary-600">Growth</span></span>
+        </a>
+        <div class="hidden md:flex items-center gap-8">
+          <a href="index.html" class="text-slate-600 hover:text-primary-600 transition">Home</a>
+          <a href="about.html" class="text-slate-600 hover:text-primary-600 transition">About</a>
+          <a href="services.html" class="text-slate-600 hover:text-primary-600 transition">Services</a>
+          <a href="blog/index.html" class="text-slate-600 hover:text-primary-600 transition">Blog</a>
+          <a href="contact.html" class="text-primary-600 font-medium">Contact</a>
+          <a href="contact.html" class="bg-primary-600 hover:bg-primary-700 text-white px-5 py-2.5 rounded-lg font-medium transition">Get Free Audit</a>
+        </div>
+        <button id="mobile-menu-btn" class="md:hidden p-2 rounded-lg hover:bg-slate-100">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>
+        </button>
+      </div>
+    </div>
+    <div id="mobile-menu" class="hidden md:hidden border-t border-slate-200 bg-white">
+      <div class="px-4 py-3 space-y-2">
+        <a href="index.html" class="block py-2 text-slate-600">Home</a>
+        <a href="about.html" class="block py-2 text-slate-600">About</a>
+        <a href="services.html" class="block py-2 text-slate-600">Services</a>
+        <a href="blog/index.html" class="block py-2 text-slate-600">Blog</a>
+        <a href="contact.html" class="block py-2 text-primary-600 font-medium">Contact</a>
+        <a href="contact.html" class="block mt-2 bg-primary-600 text-white text-center py-2.5 rounded-lg font-medium">Get Free Audit</a>
+      </div>
+    </div>
+  </nav>
+
+  <section class="gradient-bg text-white py-16 md:py-20">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <h1 class="text-4xl md:text-5xl font-extrabold mb-4">Let’s Talk Growth</h1>
+      <p class="text-xl text-blue-100 max-w-2xl">Tell us about your business. We’ll review your current digital presence and share clear recommendations — free of charge.</p>
+    </div>
+  </section>
+
+  <section class="py-16 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid lg:grid-cols-2 gap-12">
+        <!-- Form -->
+        <div>
+          <h2 class="text-2xl font-bold mb-6">Request a Free Growth Audit</h2>
+          <form id="contact-form" class="space-y-5" action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+            <div>
+              <label for="name" class="block text-sm font-medium text-slate-700 mb-1">Full Name *</label>
+              <input type="text" id="name" name="name" required class="w-full px-4 py-3 rounded-lg border border-slate-300 focus:ring-2 focus:ring-primary-500 focus:border-primary-500 outline-none transition" placeholder="Your name">
+            </div>
+            <div>
+              <label for="email" class="block text-sm font-medium text-slate-700 mb-1">Work Email *</label>
+              <input type="email" id="email" name="email" required class="w-full px-4 py-3 rounded-lg border border-slate-300 focus:ring-2 focus:ring-primary-500 focus:border-primary-500 outline-none transition" placeholder="you@company.com">
+            </div>
+            <div>
+              <label for="phone" class="block text-sm font-medium text-slate-700 mb-1">Phone / WhatsApp</label>
+              <input type="tel" id="phone" name="phone" class="w-full px-4 py-3 rounded-lg border border-slate-300 focus:ring-2 focus:ring-primary-500 focus:border-primary-500 outline-none transition" placeholder="+91 98765 43210">
+            </div>
+            <div>
+              <label for="website" class="block text-sm font-medium text-slate-700 mb-1">Website (if any)</label>
+              <input type="url" id="website" name="website" class="w-full px-4 py-3 rounded-lg border border-slate-300 focus:ring-2 focus:ring-primary-500 focus:border-primary-500 outline-none transition" placeholder="https://">
+            </div>
+            <div>
+              <label for="service" class="block text-sm font-medium text-slate-700 mb-1">What are you most interested in?</label>
+              <select id="service" name="service" class="w-full px-4 py-3 rounded-lg border border-slate-300 focus:ring-2 focus:ring-primary-500 focus:border-primary-500 outline-none transition">
+                <option value="">Select an option</option>
+                <option value="seo">SEO & Organic Growth</option>
+                <option value="ppc">Google Ads / PPC</option>
+                <option value="social">Social Media Marketing</option>
+                <option value="web">Website Design / Development</option>
+                <option value="content">Content Marketing</option>
+                <option value="full">Full Digital Growth Package</option>
+                <option value="audit">Just a Free Audit for now</option>
+              </select>
+            </div>
+            <div>
+              <label for="message" class="block text-sm font-medium text-slate-700 mb-1">Tell us a bit about your goals</label>
+              <textarea id="message" name="message" rows="4" class="w-full px-4 py-3 rounded-lg border border-slate-300 focus:ring-2 focus:ring-primary-500 focus:border-primary-500 outline-none transition" placeholder="Current challenges, goals, monthly budget range (optional)..."></textarea>
+            </div>
+            <button type="submit" class="w-full bg-primary-600 hover:bg-primary-700 text-white font-semibold py-3.5 rounded-lg transition shadow-sm">
+              Submit & Get Free Audit
+            </button>
+            <p class="text-sm text-slate-500 text-center">We’ll reply within 1 business day. No spam, ever.</p>
+          </form>
+        </div>
+
+        <!-- Info -->
+        <div class="space-y-8">
+          <div class="bg-slate-50 rounded-2xl p-8 border border-slate-200">
+            <h3 class="text-xl font-bold mb-4">What happens next?</h3>
+            <ol class="space-y-4 text-slate-600">
+              <li class="flex gap-3">
+                <span class="flex-shrink-0 w-7 h-7 bg-primary-600 text-white rounded-full flex items-center justify-center text-sm font-bold">1</span>
+                <span>You submit the form (takes less than 2 minutes).</span>
+              </li>
+              <li class="flex gap-3">
+                <span class="flex-shrink-0 w-7 h-7 bg-primary-600 text-white rounded-full flex items-center justify-center text-sm font-bold">2</span>
+                <span>We review your website / current marketing (if shared).</span>
+              </li>
+              <li class="flex gap-3">
+                <span class="flex-shrink-0 w-7 h-7 bg-primary-600 text-white rounded-full flex items-center justify-center text-sm font-bold">3</span>
+                <span>We schedule a short call to discuss findings & recommendations.</span>
+              </li>
+              <li class="flex gap-3">
+                <span class="flex-shrink-0 w-7 h-7 bg-primary-600 text-white rounded-full flex items-center justify-center text-sm font-bold">4</span>
+                <span>You decide if you want to work together — no pressure.</span>
+              </li>
+            </ol>
+          </div>
+
+          <div class="bg-primary-50 rounded-2xl p-8 border border-primary-100">
+            <h3 class="text-xl font-bold mb-4 text-primary-900">Prefer WhatsApp or Email?</h3>
+            <p class="text-slate-700 mb-4">You can also reach us directly:</p>
+            <ul class="space-y-3">
+              <li class="flex items-center gap-3">
+                <span class="text-primary-600">✉</span>
+                <a href="mailto:hello@delhidigitalgrowth.com" class="text-primary-700 font-medium hover:underline">hello@delhidigitalgrowth.com</a>
+              </li>
+              <li class="flex items-center gap-3">
+                <span class="text-primary-600">📍</span>
+                <span>Delhi NCR, India</span>
+              </li>
+            </ul>
+            <p class="mt-6 text-sm text-slate-600">Replace the email above with your real contact email before going live.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="bg-slate-900 text-slate-300 py-14">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid md:grid-cols-4 gap-10">
+        <div class="md:col-span-2">
+          <div class="flex items-center gap-2 mb-4">
+            <div class="w-9 h-9 rounded-lg bg-primary-600 flex items-center justify-center text-white font-bold">D</div>
+            <span class="font-bold text-xl text-white">Delhi Digital Growth</span>
+          </div>
+          <p class="text-slate-400 max-w-md">Results-focused digital marketing for Delhi & NCR businesses.</p>
+        </div>
+        <div>
+          <h4 class="text-white font-semibold mb-4">Quick Links</h4>
+          <ul class="space-y-2">
+            <li><a href="index.html" class="hover:text-white transition">Home</a></li>
+            <li><a href="about.html" class="hover:text-white transition">About</a></li>
+            <li><a href="services.html" class="hover:text-white transition">Services</a></li>
+            <li><a href="blog/index.html" class="hover:text-white transition">Blog</a></li>
+            <li><a href="contact.html" class="hover:text-white transition">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="text-white font-semibold mb-4">Services</h4>
+          <ul class="space-y-2">
+            <li><a href="services.html#seo" class="hover:text-white transition">SEO</a></li>
+            <li><a href="services.html#ppc" class="hover:text-white transition">Google Ads</a></li>
+            <li><a href="services.html#social" class="hover:text-white transition">Social Media</a></li>
+            <li><a href="services.html#web" class="hover:text-white transition">Web Development</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="border-t border-slate-800 mt-12 pt-8 text-center text-sm text-slate-500">
+        <p>© 2026 Delhi Digital Growth. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+  <script>
+    document.getElementById('mobile-menu-btn').addEventListener('click', () => {
+      document.getElementById('mobile-menu').classList.toggle('hidden');
+    });
+  </script>
+  <script src="js/whatsapp.js"></script>
+</body>
+</html>
